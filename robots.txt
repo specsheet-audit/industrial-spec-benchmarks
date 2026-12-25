@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://specsheet-audit.github.io/industrial-spec-benchmarks/sitemap.xml
